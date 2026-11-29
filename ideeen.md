@@ -10,7 +10,8 @@
 - [ ] 007 · Aflevering 7: facturen via Peppol met Accountable
 - [ ] 008 · Aflevering 8: zo vul ik mijn btw-aangifte in
 - [ ] 009 · Aflevering 9: sociale bijdragen
-- [ ] 010 · Aflevering 10: de website (vragen gesteld, map Video 10 staat klaar)
+- [ ] 010 · Aflevering 10: mijn website en gevonden worden in Google
+- [ ] 011 · Aflevering 11: €1.000 omzet is niet €1.000 verdiend (invulplekken: echte kosten)
 - Volgende afleveringen: zie Drive-document "Ideeën ondernemingsvideo's" (video 2 t/m 34)
 - [ ] Hoe ik mijn eerste klant vond
 - [ ] Wat kost het om een zaak te starten? (met echte cijfers: [kosten])
