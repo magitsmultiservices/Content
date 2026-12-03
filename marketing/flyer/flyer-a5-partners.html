@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<title>Magits Multiservices · Ontruiming voor professionals</title>
+<style>
+  @font-face { font-family: M; src: url(../../huisstijl/fonts/Montserrat-Medium.ttf); font-weight: 500; }
+  @font-face { font-family: M; src: url(../../huisstijl/fonts/Montserrat-Bold.ttf); font-weight: 700; }
+  @font-face { font-family: M; src: url(../../huisstijl/fonts/Montserrat-ExtraBold.ttf); font-weight: 800; }
+  @font-face { font-family: M; src: url(../../huisstijl/fonts/Montserrat-Black.ttf); font-weight: 900; }
+  @page { size: A5; margin: 0; }
+  :root { --groen: #154727; --limoen: #8CD742; --donker: #0F1A14; --grijs: #5b6660; --licht: #f3f6f2; }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: M, sans-serif; color: var(--donker); background: #fff; }
+  .blad { width: 148mm; height: 210mm; position: relative; overflow: hidden; page-break-after: always; }
+  .kop { background: var(--groen); color: #fff; padding: 7mm 9mm 6mm; display: flex; align-items: center; gap: 5mm; }
+  .kop img { height: 17mm; }
+  .kop .naam { font-weight: 800; font-size: 13pt; letter-spacing: .3pt; }
+  .kop .sub { font-weight: 500; font-size: 8pt; color: var(--limoen); letter-spacing: 1.2pt; margin-top: 1mm; }
+  .inhoud { padding: 7mm 9mm 0; }
+  h1 { font-weight: 900; font-size: 21pt; line-height: 1.08; color: var(--groen); }
+  h1 em { font-style: normal; color: var(--limoen); -webkit-text-stroke: .2pt var(--groen); }
+  .intro { font-size: 9.2pt; line-height: 1.45; margin-top: 4mm; color: var(--donker); }
+  .foto { width: 100%; height: 56mm; object-fit: cover; object-position: 50% 30%; border-radius: 3mm; margin-top: 5mm; display: block; }
+  ul.voordelen { list-style: none; margin-top: 5mm; display: grid; grid-template-columns: 1fr 1fr; gap: 3mm 4mm; }
+  ul.voordelen li { background: var(--licht); border-radius: 2.5mm; padding: 3mm 3.2mm; font-size: 8pt; line-height: 1.35; }
+  ul.voordelen b { display: block; font-weight: 800; font-size: 8.8pt; color: var(--groen); margin-bottom: .8mm; }
+  .voet { position: absolute; left: 0; right: 0; bottom: 0; background: var(--donker); color: #fff; padding: 4.5mm 9mm;
+          display: flex; justify-content: space-between; align-items: center; font-size: 8.5pt; }
+  .voet b { font-weight: 800; }
+  .voet .slogan { color: var(--limoen); font-weight: 700; letter-spacing: 1pt; font-size: 6.6pt; white-space: nowrap; }
+  h2 { font-weight: 900; font-size: 14pt; color: var(--groen); }
+  .klein { font-size: 7.6pt; color: var(--grijs); line-height: 1.4; }
+  table { width: 100%; border-collapse: collapse; margin-top: 3mm; font-size: 8.6pt; }
+  th { text-align: left; font-weight: 700; font-size: 7.4pt; color: var(--grijs); letter-spacing: .6pt; padding: 0 0 1.5mm; }
+  td { padding: 2.1mm 0; border-top: .3mm solid #dfe6dd; }
+  td.p { text-align: right; font-weight: 800; color: var(--groen); white-space: nowrap; }
+  td.x { text-align: right; color: var(--grijs); white-space: nowrap; font-size: 7.8pt; }
+  .stappen { display: grid; grid-template-columns: repeat(4, 1fr); gap: 2.5mm; margin-top: 3mm; }
+  .stap { background: var(--licht); border-radius: 2.5mm; padding: 2.6mm; font-size: 7.4pt; line-height: 1.3; }
+  .stap span { display: block; font-weight: 900; font-size: 13pt; color: var(--limoen); -webkit-text-stroke: .3pt var(--groen); }
+  .contact { display: flex; gap: 5mm; align-items: center; margin-top: 5mm; background: var(--groen); color: #fff; border-radius: 3mm; padding: 4mm 5mm; }
+  .contact img { width: 25mm; height: 25mm; background: #fff; padding: 1.2mm; border-radius: 1.5mm; }
+  .contact .groot { font-weight: 900; font-size: 13pt; }
+  .contact .klein { color: #d8e8d4; }
+  .sectie { margin-top: 5mm; }
+</style>
+</head>
+<body>
+
+<!-- VOORKANT -->
+<section class="blad">
+  <div class="kop">
+    <img src="../../huisstijl/logo-wit.png" alt="">
+    <div>
+      <div class="naam">MAGITS MULTISERVICES</div>
+      <div class="sub">ONTRUIMING · ROMMELOPHALING · TUIN</div>
+    </div>
+  </div>
+  <div class="inhoud">
+    <h1>Een woning die leeg moet?<br><em>Wij regelen het.</em></h1>
+    <p class="intro">Voor makelaars, notarissen, syndici en vastgoedbeheerders in Antwerpen, Mechelen en omstreken.
+      Van één kelder of zolder tot een volledige woning: wij halen alles weg, voeren het af en laten de ruimte proper achter.</p>
+    <img class="foto" src="foto-laden.jpg" alt="">
+    <ul class="voordelen">
+      <li><b>Prijs via foto's</b>Stuur foto's via WhatsApp en u krijgt een vaste prijs per volume.</li>
+      <li><b>Alles inbegrepen</b>Werkuren, vervoer en stortkosten zitten in de prijs. Geen verrassingen.</li>
+      <li><b>Proper opgeleverd</b>Wij dragen alles zelf en laten de ruimte netjes achter.</li>
+      <li><b>Binnen én buiten</b>Ook de tuin kan mee: de woning in één keer klaar voor verkoop of verhuur.</li>
+    </ul>
+  </div>
+  <div class="voet">
+    <div><b>+32 492 88 44 24</b> · magitsmultiservices.be</div>
+    <div class="slogan">VAKKUNDIG · NETJES · BETROUWBAAR</div>
+  </div>
+</section>
+
+<!-- ACHTERKANT -->
+<section class="blad">
+  <div class="inhoud" style="padding-top:9mm">
+    <h2>Vaste prijzen per volume</h2>
+    <p class="klein">Inclusief werkuren, vervoer en stortkosten. Voor bedrijven factureren we exclusief btw, via Peppol.</p>
+    <table>
+      <tr><th>VOLUME</th><th>VOORBEELD</th><th style="text-align:right">INCL. BTW</th><th style="text-align:right">EXCL. BTW</th></tr>
+      <tr><td>tot 4 m³</td><td>enkele meubels</td><td class="p">€ 199</td><td class="x">€ 164,46</td></tr>
+      <tr><td>tot 6 m³</td><td>kelder of garage</td><td class="p">€ 279</td><td class="x">€ 230,58</td></tr>
+      <tr><td>tot 8 m³</td><td>inboedel van een kamer</td><td class="p">€ 359</td><td class="x">€ 296,69</td></tr>
+      <tr><td>tot 10 m³</td><td>meerdere kamers</td><td class="p">€ 439</td><td class="x">€ 362,81</td></tr>
+      <tr><td>tot 15 m³</td><td>volledig appartement</td><td class="p">€ 599</td><td class="x">€ 495,04</td></tr>
+      <tr><td>tot 20 m³</td><td>volledig huis</td><td class="p">€ 759</td><td class="x">€ 627,27</td></tr>
+    </table>
+    <p class="klein" style="margin-top:2.5mm">Toeslag demontage (kasten, tuinhuizen…) of meer dan 15 m draagafstand: € 119 incl. btw (€ 98,35 excl.).
+      Geen gevaarlijk afval (asbest, vloeistoffen, gas).</p>
+
+    <div class="sectie">
+      <h2>Zo werkt het</h2>
+      <div class="stappen">
+        <div class="stap"><span>1</span>Stuur foto's via WhatsApp</div>
+        <div class="stap"><span>2</span>U krijgt een vaste prijs</div>
+        <div class="stap"><span>3</span>We plannen een moment in overleg</div>
+        <div class="stap"><span>4</span>Leeg en proper opgeleverd</div>
+      </div>
+    </div>
+
+    <div class="contact">
+      <img src="qr-whatsapp.png" alt="">
+      <div>
+        <div class="klein">Scan en stuur ons meteen foto's via WhatsApp</div>
+        <div class="groot">+32 492 88 44 24</div>
+        <div class="klein">magitsmultiservices@gmail.com · magitsmultiservices.be<br>Yelte Magits · Antwerpen, Mechelen en omstreken</div>
+      </div>
+    </div>
+  </div>
+  <div class="voet">
+    <div><b>Tuin en rommel in één keer geregeld</b></div>
+    <div class="slogan">VAKKUNDIG · NETJES · BETROUWBAAR</div>
+  </div>
+</section>
+
+</body>
+</html>
