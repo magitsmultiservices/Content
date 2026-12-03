@@ -1,95 +1,95 @@
-Doelgroep,Naam,Gemeente,Adres,E-mail,Telefoon,Bron,Welke mail,Status,Verstuurd op,Opgebeld op,Reactie / opmerking
-Makelaar,ERA Vijfhoek,Mechelen,Raghenoplein 15,info@eravijfhoek.be,,https://www.era.be/nl/era-vijfhoek/mechelen,1. Makelaars,Nog te sturen,,,Site vermeldt ook vijfhoek@era.be: nakijken
-Makelaar,De Makelaardij,Mechelen,Guldenstraat 22,info@demakelaardij.be,015 20 20 82,https://www.spotto.be/nl/makelaar/de-makelaardij/gl1v59NL2k2z4qzhtBOcEw,1. Makelaars,Nog te sturen,,,
-Makelaar,Altro Vastgoed Mechelen,Mechelen,Olivetenvest 1,info@altro-vastgoed.be,015 63 80 43,https://www.spotto.be/nl/makelaar/altro-vastgoed-mechelen/4e-8IEEOUESAyVQTTlQU4g,1. Makelaars,Nog te sturen,,,
-Makelaar,Vansweevelt Vastgoed,Mechelen,Sint-Katelijnestraat 13,info@vansweevelt.be,015 69 02 11,https://www.vansweevelt.be/kantoren/mechelen,1. Makelaars,Nog te sturen,,,
-Makelaar,BM Vastgoed,Mechelen,Frederik de Merodestraat 111,info@bmvastgoed.be,015 79 15 99,https://www.bmvastgoed.be/nl/contact/,1. Makelaars,Nog te sturen,,,
-Makelaar,Copandi,Mechelen,Korenmarkt 55,info@copandi.be,015 79 46 44,https://copandi.be/kantoren/mechelen/,1. Makelaars,Nog te sturen,,,
+Doelgroep,Naam,Gemeente,Adres,E-mail,Telefoon,"Bron (eigen website, nagekeken 3/12/2026)",Welke mail,Status,Verstuurd op,Opgebeld op,Reactie / opmerking
+Makelaar,ERA Vijfhoek,Mechelen,Raghenoplein 15,info@eravijfhoek.be,015 21 98 88,https://www.era.be/nl/era-vijfhoek/mechelen,1. Makelaars,Nog te sturen,,,
+Makelaar,De Makelaardij,Mechelen,Guldenstraat 22,info@demakelaardij.be,015 20 20 82,https://www.demakelaardij.be/nl/over-ons,1. Makelaars,Nog te sturen,,,
+Makelaar,Altro Vastgoed Mechelen,Mechelen,Olivetenvest 1,info@altro-vastgoed.be,,https://altro.be/,1. Makelaars,Nog te sturen,,,Telefoon kantoor Mechelen niet op site gevonden
+Makelaar,Vansweevelt Vastgoed,Mechelen,Sint-Katelijnestraat 13,info@vansweevelt.be,015 69 02 11,https://www.vansweevelt.be/contact-makelaardij,1. Makelaars,Nog te sturen,,,
+Makelaar,BM Vastgoed,Mechelen,Frederik de Merodestraat 111,info@bmvastgoed.be,015 79 15 99,https://www.bmvastgoed.be/nl/over-ons/,1. Makelaars,Nog te sturen,,,
+Makelaar,Copandi,Mechelen,Korenmarkt 55,info@copandi.be,0800 54 311,https://copandi.be/over-ons,1. Makelaars,Nog te sturen,,,Gratis nummer
 Makelaar,Malines Group,Mechelen,Gentsesteenweg 125A,info@malines-group.be,015 21 68 50,https://malines-group.be/contact,1. Makelaars,Nog te sturen,,,
-Makelaar,ERA Antwerpen,Antwerpen,Van Meterenkaai 1,hello@era.be,,https://www.era.be/nl/era/antwerpen,1. Makelaars,Nog te sturen,,,Algemeen ERA-adres: liever een kantooradres zoeken
-Makelaar,Immo De Laet,Antwerpen,,info@immodelaet.be,03 644 00 88,https://www.immodelaet.be/contact,1. Makelaars,Nog te sturen,,,
-Makelaar,Carl Martens Immobiliën,Antwerpen,Britselei 24,immo@carlmartens.be,03 226 85 00,https://carlmartens.be/nl/contact,1. Makelaars,Nog te sturen,,,
+Makelaar,ERA Antwerpen,Antwerpen,Van Meterenkaai 1,hello@era.be,03 296 37 69,https://www.era.be/nl/era/antwerpen,1. Makelaars,Nog te sturen,,,Adres op de kantoorpagina is het algemene ERA-adres
+Makelaar,Immo De Laet,Antwerpen,,info@immodelaet.be,03 644 00 88,https://www.immodelaet.be/over-ons,1. Makelaars,Nog te sturen,,,
+Makelaar,Carl Martens Immobiliën,Antwerpen,Britselei 24,immo@carlmartens.be,03 226 85 00,https://carlmartens.be/nl/contact,1. Makelaars,Nog te sturen,,,Ook info@carlmartens.be op de site
 Makelaar,Immo C&S,Antwerpen,Amsterdamstraat 27,info@immo-cs.be,03 233 53 33,https://www.immo-cs.be/contact,1. Makelaars,Nog te sturen,,,
-Makelaar,Sinjoor Makelaars (stad),Antwerpen,Vlaamsekaai 49-50,stad@sinjoor.be,03 283 05 00,https://sinjoor.be/kantoor/kantoor-antwerpen,1. Makelaars,Nog te sturen,,,
+Makelaar,Sinjoor Makelaars (stad),Antwerpen,Vlaamsekaai 49-50,stad@sinjoor.be,03 283 05 00,https://sinjoor.be/contact,1. Makelaars,Nog te sturen,,,Algemeen: info@sinjoor.be
 Makelaar,Hans Immo,Antwerpen,Britselei 42,info@hansimmo.be,03 290 30 30,https://www.hansimmo.be/contact,1. Makelaars,Nog te sturen,,,
 Notaris,Notaris Adrienne Spaepen,Mechelen,G. de Stassartstraat 24,info@notaris-spaepen.be,015 28 60 10,https://www.notarisadriennespaepen.be/nl,2. Notarissen,Nog te sturen,,,
 Notaris,Notaris Gauthier Clerens,Mechelen,Korenmarkt 47,info@notaris-clerens.be,015 41 53 25,https://www.notaris-clerens.be/nl,2. Notarissen,Nog te sturen,,,
-Notaris,Notaris Katrien Honinckx,Mechelen,Gentsesteenweg 46,notaris@notarishoninckx.be,015 41 22 00,https://www.notarishoninckx.be/nl/gentsesteenweg-46-2800-mechelen,2. Notarissen,Nog te sturen,,,
+Notaris,Notaris Katrien Honinckx,Mechelen,Gentsesteenweg 46,notaris@notarishoninckx.be,015 41 22 00,https://www.notarishoninckx.be/nl,2. Notarissen,Nog te sturen,,,
 Notaris,Notarisvennootschap VdW,Mechelen,Koning Albertstraat 227,info@vdwnotarissen.be,015 20 13 64,https://www.vdwnotarissen.be/nl,2. Notarissen,Nog te sturen,,,
 Notaris,Notaris Valérie Benfeld,Mechelen (Leest),Leest-Dorp 22,info@notariaatvb.be,015 41 30 05,https://www.notariaatvb.be/nl,2. Notarissen,Nog te sturen,,,
-Notaris,Unilexa geassocieerde notarissen,Mechelen,Stuivenbergvaart 94,info@unilexanotarissen.be,03 457 01 46,https://www.unilexanotarissen.be/nl/stuivenbergvaart-94-2800-mechelen-0,2. Notarissen,Nog te sturen,,,
-Notaris,Luyten & Spruyt,Mechelen,Liersesteenweg 182,info@luyten-spruyt.be,015 28 52 10,https://www.notarissenluytenspruyt.be/nl/liersesteenweg-182-2800-mechelen,2. Notarissen,Nog te sturen,,,
+Notaris,Unilexa geassocieerde notarissen,Mechelen,Stuivenbergvaart 94,info@unilexanotarissen.be,03 457 01 46,https://www.unilexanotarissen.be/nl,2. Notarissen,Nog te sturen,,,Zelfde kantoor heeft ook een vestiging in Edegem
+Notaris,Luyten & Spruyt,Mechelen,Liersesteenweg 182,info@luyten-spruyt.be,015 28 52 10,https://www.notarissenluytenspruyt.be/nl,2. Notarissen,Nog te sturen,,,
 Notaris,De Backer & Van Grinderbeek,Mechelen,Van Benedenlaan 67,info@dvnot.be,015 41 22 53,https://www.notarisdebacker.be/nl,2. Notarissen,Nog te sturen,,,
-Notaris,Notaris Eline Goovaerts,Mechelen,Frederik de Merodestraat 99,,015 28 90 20,https://www.notarisgoovaerts.be/nl,2. Notarissen,Eerst bellen,,,Alleen persoonlijk mailadres gevonden: bellen of contactformulier
-Notaris,Notaris Paul Verhavert,Mechelen,Van Benedenlaan 36,,015 41 21 66,https://www.notarisverhavert.be/nl,2. Notarissen,Eerst bellen,,,Alleen persoonlijk mailadres gevonden: bellen of contactformulier
+Notaris,Notaris Eline Goovaerts,Mechelen,Frederik de Merodestraat 99,,015 28 90 20,https://www.notarisgoovaerts.be/nl,2. Notarissen,Eerst bellen,,,Op de site staan alleen persoonlijke adressen
+Notaris,Notaris Paul Verhavert,Mechelen,Van Benedenlaan 36,,015 41 21 66,https://www.notarisverhavert.be/nl,2. Notarissen,Eerst bellen,,,Op de site staan alleen persoonlijke adressen
 Notaris,Notaris G. Beuckelaers,Antwerpen (Berchem),Grote Steenweg 293,notaris@notarisbeuckelaers.be,03 218 40 96,https://www.notarisbeuckelaers.be/nl,2. Notarissen,Nog te sturen,,,
-Notaris,Notariaat Anton Van Bael,Antwerpen (Berchem),Uitbreidingstraat 10-16,info@notariaatantonvanbael.be,03 535 11 60,https://notariaatantonvanbael.be/contact,2. Notarissen,Nog te sturen,,,
-Notaris,Dierickx & Godts,Antwerpen (Berchem),Grotesteenweg 155,info@dgnotarissen.be,03 230 25 15,https://www.dgnotarissen.be/nl/grotesteenweg-155-2600-antwerpen-berchem,2. Notarissen,Nog te sturen,,,
+Notaris,Notariaat Anton Van Bael,Antwerpen (Berchem),Uitbreidingstraat 10-16,info@notariaatantonvanbael.be,03 535 11 60,https://notariaatantonvanbael.be/,2. Notarissen,Nog te sturen,,,
+Notaris,Dierickx & Godts,Antwerpen (Berchem),Grotesteenweg 155,info@dgnotarissen.be,03 230 25 15,https://www.dgnotarissen.be/nl,2. Notarissen,Nog te sturen,,,
 Notaris,LIBRIS Notarissen,Antwerpen (Wilrijk),Prins Boudewijnlaan 50,info@librisnotarissen.be,03 281 03 61,https://www.librisnotarissen.be/nl,2. Notarissen,Nog te sturen,,,
-Notaris,Lato Notarissen,Wilrijk,Jules Moretuslei 372,info@lato.be,03 827 10 38,https://www.lato.be/contact,2. Notarissen,Nog te sturen,,,
-Syndicus,Hevo Vastgoed,Mechelen,Geitestraat 11,info@hevo.be,,https://www.spotto.be/nl/makelaar/hevo-vastgoed/PFWgvYmu7Ue9pKhFkvKtAw,3. Syndici,Nog te sturen,,,
-Syndicus,Syncura Mechelen,Mechelen,Bedrijvenlaan Mechelen-Zuid 5,mechelen@syncura.be,09 280 80 34,https://www.syncura.be/kantoren/mechelen-vilvoorde/,3. Syndici,Nog te sturen,,,
+Notaris,Lato Notarissen,Wilrijk,Jules Moretuslei 372,info@lato.be,03 827 10 38,https://www.lato.be/,2. Notarissen,Nog te sturen,,,
+Syndicus,Hevo Vastgoed,Mechelen,Geitestraat 11,info@hevo.be,015 41 83 14,https://hevo.be/contacteer-ons/,3. Syndici,Nog te sturen,,,
+Syndicus,Syncura Mechelen,Mechelen,Bedrijvenlaan Mechelen-Zuid 5,mechelen@syncura.be,09 280 80 34,https://www.syncura.be/kantoren/mechelen-vilvoorde/,3. Syndici,Nog te sturen,,,Werkt op afspraak
 Syndicus,Syncura Antwerpen,Antwerpen (Berchem),Berchemstadionstraat 76,antwerpen@syncura.be,09 280 80 34,https://www.syncura.be/kantoren/antwerpen/,3. Syndici,Nog te sturen,,,
 Syndicus,e-beheer.be,Regio Mechelen,,info@e-beheer.be,0474 85 32 96,https://www.e-beheer.be/,3. Syndici,Nog te sturen,,,
-Syndicus,Trent Immo,Antwerpen (Berchem),Elisabethlaan 95,syndicus@trentimmo.be,,https://www.trentimmo.be/,3. Syndici,Nog te sturen,,,
-Syndicus,Skyline Plus,Leuven/Mechelen/Antwerpen,,info@skylineplus.be,,https://www.skylineplus.be/contact,3. Syndici,Nog te sturen,,,
-Woonzorgcentrum,Hof van Egmont (Zorgbedrijf Rivierenland),Mechelen,Hendrik Speecqvest 5,hve.onthaal@zbrivierenland.be,015 41 29 44,https://www.mechelen.be/woonzorgcentrum-hof-van-egmont,4. Woonzorgcentra,Nog te sturen,,,Vraag naar de sociale dienst
-Woonzorgcentrum,De Lisdodde (Zorgbedrijf Rivierenland),Mechelen,Frans Broersstraat 1,lisdodde.onthaal@zbrivierenland.be,015 47 81 00,https://delisdodde.zorgbedrijfrivierenland.be/,4. Woonzorgcentra,Nog te sturen,,,Vraag naar de sociale dienst
-Woonzorgcentrum,Stad Mechelen ouderenbeleid,Mechelen,,senioren@mechelen.be,015 28 00 00,https://www.mechelen.be/gezondheid-en-ondersteuning/ondersteuning-voor-ouderen/zorg-en-gezondheid-voor-ouderen/woonzorgcentra-en-rond-mechelen,4. Woonzorgcentra,Nog te sturen,,,Lijst van alle woonzorgcentra rond Mechelen op deze pagina
-Verhuisfirma,VS Verhuisfirma Mechelen,Mechelen,,info@verhuizingenmechelen.be,0460 20 28 09,https://verhuizingenmechelen.be/,5. Verhuis en schoonmaak,Nog te sturen,,,
+Syndicus,Trent Immo,Antwerpen (Berchem),Elisabethlaan 95,syndicus@trentimmo.be,03 237 07 09,https://www.trentimmo.be/contact.html,3. Syndici,Nog te sturen,,,
+Syndicus,Skyline Plus,Leuven/Mechelen/Antwerpen,,info@skylineplus.be,,https://www.skylineplus.be/contact,3. Syndici,Nog te sturen,,,Geen telefoonnummer op de site
+Woonzorgcentrum,Hof van Egmont (Zorgbedrijf Rivierenland),Mechelen,Hendrik Speecqvest 5,hve.onthaal@zbrivierenland.be,015 41 29 44,https://www.zorgbedrijfrivierenland.be/zorg-voor-ouderen/woonzorgcentra/woonzorgcentrum-hof-van-egmont,4. Woonzorgcentra,Nog te sturen,,,Vraag naar de sociale dienst
+Woonzorgcentrum,De Lisdodde (Zorgbedrijf Rivierenland),Mechelen,Frans Broersstraat 1,lisdodde.onthaal@zbrivierenland.be,015 47 81 00,https://www.zorgbedrijfrivierenland.be/zorg-voor-ouderen/woonzorgcentra/woonzorgcentrum-de-lisdodde,4. Woonzorgcentra,Nog te sturen,,,Vraag naar de sociale dienst
+Woonzorgcentrum,Stad Mechelen ouderenbeleid,Mechelen,,senioren@mechelen.be,015 28 00 00,https://www.mechelen.be/gezondheid-en-ondersteuning/ondersteuning-voor-ouderen/zorg-en-gezondheid-voor-ouderen/woonzorgcentra-en-rond-mechelen,4. Woonzorgcentra,Nog te sturen,,,
+Verhuisfirma,VS Verhuisfirma Mechelen,Mechelen,,info@verhuizingenmechelen.be,0460 20 28 09,https://verhuizingenmechelen.be/contact/,5. Verhuis en schoonmaak,Nog te sturen,,,
 Verhuisfirma,Mechels Verhuisbedrijf,Bonheiden,,info@verhuisbedrijf.be,015 62 33 00,https://www.verhuisbedrijf.be/nl/contact/contact,5. Verhuis en schoonmaak,Nog te sturen,,,
-Verhuisfirma,De Bresser,Regio Mechelen,,info@de-bresser.be,02 670 18 94,https://de-bresser.be/verhuisfirma-mechelen/,5. Verhuis en schoonmaak,Nog te sturen,,,
+Verhuisfirma,De Bresser,Regio Mechelen,,info@de-bresser.be,02 670 18 94,https://de-bresser.be/,5. Verhuis en schoonmaak,Nog te sturen,,,
 Verhuisfirma,Van Hoevelen Verhuizingen,Mechelen,De Regenboog 5L,info@vanhoevelen.be,0495 26 32 56,https://verhuisfirmavanhoevelen.be/contact/,5. Verhuis en schoonmaak,Nog te sturen,,,
-Verhuisfirma,Verhuisteam,Mechelen,Vredestraat 16,,0469 11 80 79,https://www.all-in-belgie.be/mechelen-verhuizingen-verhuizers-en-verhuisbedrijven-verhuizer-verhuizingen-5c81742600.html,5. Verhuis en schoonmaak,Eerst bellen,,,Alleen persoonlijk mailadres gevonden: bellen
-Aannemer,VdA Renovatiewerken,Rumst,Varenstraat 65,info@vda-renovatiewerken.be,0473 80 06 54,https://vda-renovatiewerken.be/over-ons/,6. Aannemers,Nog te sturen,,,
-Aannemer,ACON renovaties,Mechelen,Koningin Astridlaan 29,info@acon.be,0471 83 63 38,https://acon.be/totaalrenovatie.html,6. Aannemers,Nog te sturen,,,
-Aannemer,Carimans Bouwonderneming,Mechelen,Schaliënhoevedreef 5,info@carimans.com,,https://www.carimans.be/renovatie-aannemer-mechelen,6. Aannemers,Nog te sturen,,,Telefoonnummer op site nakijken
-Aannemer,Savi Construct,Antwerpen (Wilrijk),Boekstraat 71,info@saviconstruct.be,,https://www.saviconstruct.be/renovatiewerken-mechelen,6. Aannemers,Nog te sturen,,,
-Aannemer,BRIQ,Mechelen,Stuivenbergvaart 52/1,info@briq.be,0479 90 96 10,https://www.briq.be/,6. Aannemers,Nog te sturen,,,
-Aannemer,Hot 'n Cold Service,Bonheiden,Van Uytvenlaan 4,info@hotandcoldservice.be,0484 51 14 43,https://www.all-in-belgie.be/loodgietersbedrijf-aannemer-voor-badkamerrenovatie-radiatoren-vervangen-mechelen-antwerpen-605c4f3500.html,6. Aannemers,Nog te sturen,,,
+Verhuisfirma,Verhuisteam,Mechelen,Vredestraat 16,info@verhuisteam.be,015 79 15 73,https://verhuisteam.be/,5. Verhuis en schoonmaak,Nog te sturen,,,Algemeen adres staat wel op de site
+Aannemer,VdA Renovatiewerken,Rumst,Varenstraat 65,info@vda-renovatiewerken.be,0473 80 06 54,https://www.vda-renovatiewerken.be/contact/,6. Aannemers,Nog te sturen,,,
+Aannemer,ACON renovaties,Mechelen,Koningin Astridlaan 29,info@acon.be,0471 83 63 38,https://acon.be/,6. Aannemers,Nog te sturen,,,
+Aannemer,Carimans Bouwonderneming,Mechelen,Schaliënhoevedreef 5,info@carimans.com,,https://www.carimans.be/nl/renovatie-aannemer-mechelen,6. Aannemers,Nog te sturen,,,Telefoonnummer op de site onduidelijk
+Aannemer,Savi Construct,Antwerpen (Wilrijk),Boekstraat 71,info@saviconstruct.be,0467 09 82 11,https://www.saviconstruct.be/renovatiewerken-mechelen,6. Aannemers,Nog te sturen,,,
+Aannemer,BRIQ,Mechelen,Stuivenbergvaart 52/1,info@briq.be,0479 90 96 10,https://www.briq.be/contact/,6. Aannemers,Nog te sturen,,,
+Aannemer,Hot 'n Cold Service,Bonheiden,Van Uytvenlaan 4,info@hotandcoldservice.be,0484 51 14 43,https://hotandcoldservice.be/contact/,6. Aannemers,Nog te sturen,,,
 Aannemer,Re-Construct,Duffel,Hoevelaan 25,info@reconstructbv.be,0470 09 98 19,https://www.reconstructbv.be/,6. Aannemers,Nog te sturen,,,
-Notaris,"Morrens, Coelst & Somers",Bonheiden,Rijmenamseweg 81B,info@notarissenbonheiden.be,015 51 52 45,https://www.notaire.be/etude/morrens-coelst-somers-notarissen,2. Notarissen,Nog te sturen,,,
-Notaris,"Huygens, Lefevre & Guldemont",Mechelen,Veemarkt,info@notarissenveemarkt.be,,https://immo.notaire.be/nl/notariskantoren/460054,2. Notarissen,Nog te sturen,,,Adres en telefoon op site nakijken
-Notaris,"Vlaeymans, Verdonck & Knevels",Sint-Katelijne-Waver,Duffelsesteenweg 20,info@notariaatskw.be,015 31 43 31,https://www.notaire.be/etude/vlaeymans-verdonck-knevels,2. Notarissen,Nog te sturen,,,
-Notaris,Coussement & Liekens,Sint-Katelijne-Waver (OLV-Waver),Mechelbaan 33,info@clnotarissen.be,015 75 21 31,https://www.notaire.be/etude/coussement-liekens-notarissen,2. Notarissen,Nog te sturen,,,
-Notaris,Notaris Jan Delang,Duffel,Kiliaanstraat 14,info@notarisdelang.be,015 31 31 75,https://www.notaire.be/etude/notaris-jan-delang,2. Notarissen,Nog te sturen,,,
-Notaris,M2 Notarissen,Lier,Mechelsesteenweg 92,info@m2notarissen.be,03 480 00 46,https://www.notaire.be/etude/m2-notarissen,2. Notarissen,Nog te sturen,,,
-Notaris,Verholen & Lybaert,Willebroek,Fabrieksstraat 17,info@vlnot.be,03 886 61 00,https://www.notaire.be/etude/hilde-verholen-gerrit-lybaert-geassocieerde-notarissen,2. Notarissen,Nog te sturen,,,
-Notaris,Notaris Leocadia Scheltens,Willebroek,Groenelaan 30,notaris@notaris-scheltens.be,03 886 60 14,https://www.notaire.be/etude/cadia-scheltens,2. Notarissen,Nog te sturen,,,
-Notaris,Notaris Kathleen Van Steen,Zemst (Weerde),Heidestraat 1,info@notariaatzemst.be,015 61 15 26,https://www.lexgo.be/nl/notarissen/14654-kantoor-kathleen-van-steen-notarisvennootschap,2. Notarissen,Nog te sturen,,,
-Notaris,Van de Poel & Pinoy,Putte (Beerzel),Hoogstraat 86,info@notarisvandepoel.be,015 75 62 38,https://www.notaire.be/etude/van-de-poel-pinoy,2. Notarissen,Nog te sturen,,,
-Notaris,"Tobback, Wellekens & Rooms",Boom,H. Spillemaeckersstraat 50,info@notarissenboom.be,03 888 02 05,https://www.notaire.be/Etude/tobback-wellekens-rooms,2. Notarissen,Nog te sturen,,,Arbor notarisvennootschap gebruikt hetzelfde adres
-Notaris,NOVI notarissen,Heist-op-den-Berg,Binnenweg 21,info@novi.be,015 23 03 30,https://www.notaire.be/etude/novi,2. Notarissen,Nog te sturen,,,
-Notaris,Cuypers & Cuypers,Heist-op-den-Berg,Frans Coeckelbergstraat 14,kantoor@notariscuypers.be,015 24 11 63,https://www.notaire.be/etude/notarissen-cuypers-cuypers,2. Notarissen,Nog te sturen,,,
-Notaris,Notaris Erika Isenborghs,Heist-op-den-Berg,Molenstraat 106,,015 24 12 40,https://www.notaire.be/etude/notaris-erika-isenborghs,2. Notarissen,Eerst bellen,,,Geen algemeen mailadres gevonden
-Notaris,Notaris Cuvelier,Berlaar,Markt 85,,03 482 10 40,https://www.openingsuren.vlaanderen/notarissen/2590-berlaar,2. Notarissen,Eerst bellen,,,Geen mailadres gevonden
-Notaris,"Van Campenhout, Arnauts & Willems",Keerbergen,Tremelobaan 61,info@notarissenkeerbergen.be,,https://www.notaire.be/etude/van-campenhout-arnauts-willems,2. Notarissen,Nog te sturen,,,
-Notaris,Notabo,Boortmeerbeek,Nieuwe weg 7,info@notabo.be,,https://www.notaire.be/etude/notabo,2. Notarissen,Nog te sturen,,,Adres op site nakijken
-Notaris,Notaris Kevin Verhaeghe,Steenokkerzeel,Van Frachenlaan 34,,02 751 95 22,https://www.notaire.be/etude/notaris-kevin-verhaeghe,2. Notarissen,Eerst bellen,,,Alleen persoonlijk mailadres gevonden
-Notaris,Lens & Abbeloos,Vilvoorde,Grote Markt 21,,02 251 51 39,https://www.lexgo.be/nl/notarissen/15157-lens-abbeloos-notarissen,2. Notarissen,Eerst bellen,,,Geen mailadres gevonden
-Notaris,Peers en Vandenbosch,Vilvoorde,Van Helmontstraat 2,,02 251 00 97,https://www.notaire.be/Etude/peers-en-vandenbosch,2. Notarissen,Eerst bellen,,,Alleen persoonlijk mailadres gevonden
-Notaris,Notaris Katrien Devijver,Kampenhout,Frederik Wouterslaan 23,,016 65 50 21,https://www.notaire.be/etude/notaris-katrien-devijver,2. Notarissen,Eerst bellen,,,Geen mailadres gevonden
-Notaris,Moyson en Prodan,Kapelle-op-den-Bos,Acacialaan 37,info@not-moyson-prodan.be,,https://www.notaire.be/etude/notariskantoor-moyson-en-prodan,2. Notarissen,Nog te sturen,,,
-Notaris,Boes & Praet,Grimbergen,Beiaardlaan 40,info@grimnot.be,02 269 13 92,https://www.notaire.be/etude/benedicte-boes-steven-praet,2. Notarissen,Nog te sturen,,,
-Notaris,Bieseman & Van Riet,Grimbergen (Humbeek),Ter Eikenlaan 2,info@notariaathumbeek.be,02 269 15 04,https://www.notaire.be/etude/bieseman-van-riet-geassocieerde-notarissen,2. Notarissen,Nog te sturen,,,Eigen site vermeldt mogelijk ander adres: nakijken
-Notaris,Verhaegen Eekhaut Verlinden,Puurs-Sint-Amands,Molenstraat 6B,info@notarissenvev.be,03 889 01 10,https://www.notaire.be/etude/verhaegen-en-verlinden-notarisvennootschap,2. Notarissen,Nog te sturen,,,
-Notaris,"Hellemans, Cuypers & Lepoutre",Hemiksem,Molendreef 20,notaris@notahem.be,03 887 45 09,https://www.notaire.be/notaire/hilde-hellemans,2. Notarissen,Nog te sturen,,,
-Notaris,Notarissen Aartselaar,Aartselaar,Antwerpsesteenweg 36,info@notarissenaartselaar.be,03 870 85 55,https://www.notaire.be/etude/notarissen-aartselaar-geassocieerde-notarissen,2. Notarissen,Nog te sturen,,,
-Notaris,Notaris Jan Kindermans,Edegem,Prins Boudewijnlaan 243,notaris@notariskindermans.be,03 443 94 90,https://www.notaire.be/etude/notaris-jan-kindermans,2. Notarissen,Nog te sturen,,,
-Notaris,Notaris Patrick Knevels,Mortsel,Liersesteenweg 135,info@notarisknevels.be,03 448 12 20,https://www.notaire.be/etude/notaris-patrick-knevels,2. Notarissen,Nog te sturen,,,
-Notaris,Notaris Ilse Janssens,Kontich,Antwerpsesteenweg 83,,03 457 33 65,https://www.notaire.be/etude/notaris-ilse-janssens,2. Notarissen,Eerst bellen,,,Alleen persoonlijk mailadres gevonden
-Makelaar,Heylen Vastgoed Lier,Lier,Antwerpsesteenweg 359,,03 361 00 03,https://www.heylenvastgoed.be/en/office/lier,1. Makelaars,Eerst bellen,,,Mailadres via contactpagina; adres nakijken
-Makelaar,Immobiliën Ignace Leysen,Lier,Kartuizersvest 9,,03 480 04 40,https://www.openingsuren.vlaanderen/immobilien/2500-lier,1. Makelaars,Eerst bellen,,,
-Makelaar,Lanens & Partners,Lier,Vismarkt 5,,03 488 64 64,https://www.openingsuren.vlaanderen/immobilien/2500-lier,1. Makelaars,Eerst bellen,,,
-Makelaar,Vastgoedplus,Duffel / Lier,,info@vastgoedplus.be,015 200 999,https://www.immoweb.be/en/agency/vastgoedplus/1755337,1. Makelaars,Nog te sturen,,,
-Makelaar,Pandenjagers,Duffel (regio),,info@pandenjagers.be,015 67 70 00,https://www.immoscoop.be/en/for-sale/2570-duffel/1090601,1. Makelaars,Nog te sturen,,,
-Makelaar,HFS-immo,Mechelen,Leopoldstraat 70/8,info@hfs-immo.be,0497 57 36 87,https://realo.be/en/real-estate-agencies/bonheiden-2820/district-bonheiden-centrum,1. Makelaars,Nog te sturen,,,
-Makelaar,Immova,Sint-Katelijne-Waver,Lemanstraat 5,,015 31 31 50,https://www.openingsuren.vlaanderen/immobilien/2860-sint-katelijne-waver,1. Makelaars,Eerst bellen,,,
-Makelaar,C&M Vastgoed,Heist-op-den-Berg,Bergstraat 184,info@cm-vastgoed.be,,https://www.immoscoop.be/en/for-sale/2220-heist-op-den-berg/1137147,1. Makelaars,Nog te sturen,,,Telefoon op site nakijken
-Makelaar,Boonstra Vastgoed,Heist-op-den-Berg / Willebroek,,info@boonstravastgoed.be,0474 78 07 73,https://www.immoweb.be/en/classified/house/for-sale/heist-op-den-berg/2220/21829073,1. Makelaars,Nog te sturen,,,
-Makelaar,Hillewaere Vastgoed Heist-op-den-Berg,Heist-op-den-Berg,Bergstraat 109,vastgoed.heistopdenberg@hillewaere.be,015 69 59 59,https://www.luxevastgoed.be/en/brokers/hillewaere-vastgoed/heist-op-den-berg,1. Makelaars,Nog te sturen,,,
-Makelaar,Heylen Vastgoed Heist-op-den-Berg,Heist-op-den-Berg,Theofiel De Biestraat 11,,015 79 33 30,https://www.heylenvastgoed.be/en/office/heist-op-den-berg,1. Makelaars,Eerst bellen,,,
-Makelaar,Heylen Vastgoed Mortsel,Mortsel,Antwerpsestraat 34,,03 304 72 30,https://www.heylenvastgoed.be/en/office/mortsel,1. Makelaars,Eerst bellen,,,
-Makelaar,Dewaele Boom,Boom,Grote Markt 16,,,https://www.dewaele.com/nl/kantoren/boom,1. Makelaars,Eerst bellen,,,Contactgegevens op dewaele.com; ook kantoren in Puurs en Mechelen
-Makelaar,Dewaele Vilvoorde,Vilvoorde,Jean Baptiste Nowélei 37 A,,,https://www.dewaele.com/nl/kantoren/vilvoorde,1. Makelaars,Eerst bellen,,,Contactgegevens op dewaele.com
-Makelaar,Immo Vertommen,Keerbergen,Achiel Cleynhenslaan 19,,0496 26 47 26,https://www.luxevastgoed.be/en/brokers/immo-vertommen/keerbergen,1. Makelaars,Eerst bellen,,,Alleen persoonlijk mailadres gevonden
+Notaris,"Morrens, Coelst & Somers",Bonheiden,Rijmenamseweg 81B,info@notarissenbonheiden.be,015 51 52 45,https://www.notarissenbonheiden.be/nl,2. Notarissen,Nog te sturen,,,
+Notaris,"Huygens, Lefevre & Guldemont",Mechelen,Veemarkt,info@notarissenveemarkt.be,015 28 75 40,https://notarissenveemarkt.be/contact/,2. Notarissen,Nog te sturen,,,
+Notaris,"Vlaeymans, Verdonck & Knevels",Sint-Katelijne-Waver,Duffelsesteenweg 20,info@notariaatskw.be,015 31 43 31,https://www.notariaatskw.be/nl,2. Notarissen,Nog te sturen,,,
+Notaris,Coussement & Liekens,Sint-Katelijne-Waver (OLV-Waver),Mechelbaan 33,info@clnotarissen.be,015 75 21 31,https://www.notaire.be/etude/coussement-liekens-notarissen,2. Notarissen,Nog te sturen,,,Bevestigd via de notarisgids notaire.be
+Notaris,Notarissen Somers (vroeger notaris Jan Delang),Duffel,Kiliaanstraat 14,info@notarissomers.be,015 31 31 75,https://www.notarissomers.be/nl,2. Notarissen,Nog te sturen,,,Kantoor heet nu Notarissen Somers (vroeger notaris Delang)
+Notaris,M2 Notarissen,Lier,Mechelsesteenweg 92,info@m2notarissen.be,03 480 00 46,https://www.m2notarissen.be/nl,2. Notarissen,Nog te sturen,,,
+Notaris,Verholen & Lybaert,Willebroek,Fabrieksstraat 17,info@vlnot.be,03 886 61 00,https://www.vlnot.be/nl,2. Notarissen,Nog te sturen,,,
+Notaris,Notaris Leocadia Scheltens,Willebroek,Groenelaan 30,notaris@notaris-scheltens.be,03 886 60 14,https://www.notaris-scheltens.be/nl,2. Notarissen,Nog te sturen,,,
+Notaris,Notaris Kathleen Van Steen,Zemst (Weerde),Heidestraat 1,info@notariaatzemst.be,015 61 15 26,https://www.notariaatzemst.be/nl,2. Notarissen,Nog te sturen,,,
+Notaris,Van de Poel & Pinoy,Putte (Beerzel),Hoogstraat 86,info@notarisvandepoel.be,015 75 62 38,https://www.notarisvandepoel.be/nl,2. Notarissen,Nog te sturen,,,
+Notaris,"Tobback, Wellekens & Rooms",Boom,H. Spillemaeckersstraat 50,info@notarissenboom.be,03 888 02 05,https://www.notarissenboom.be/nl,2. Notarissen,Nog te sturen,,,
+Notaris,NOVI notarissen,Heist-op-den-Berg,Binnenweg 21,info@novi.be,015 23 03 30,https://www.novi.be/,2. Notarissen,Nog te sturen,,,
+Notaris,Cuypers & Cuypers,Heist-op-den-Berg,Frans Coeckelbergstraat 14,kantoor@notariscuypers.be,015 24 11 63,https://www.notariscuypers.be/nl,2. Notarissen,Nog te sturen,,,
+Notaris,Notaris Erika Isenborghs,Heist-op-den-Berg,Molenstraat 106,notaris@notaris-hallaar.be,015 24 12 40,https://www.notaris-hallaar.be/nl,2. Notarissen,Nog te sturen,,,Kantoor in Hallaar (Heist-op-den-Berg)
+Notaris,Notaris Cuvelier,Berlaar,Markt 85,,03 482 10 40,https://www.openingsuren.vlaanderen/notarissen/2590-berlaar,2. Notarissen,Niet bevestigd,,,Geen eigen website gevonden; nummer alleen uit een gids
+Notaris,"Van Campenhout, Arnauts & Willems",Keerbergen,Tremelobaan 61,info@notarissenkeerbergen.be,015 52 07 50,https://www.notarissenkeerbergen.be/nl,2. Notarissen,Nog te sturen,,,
+Notaris,Notabo,Boortmeerbeek,Nieuwe weg 7,info@notabo.be,015 52 08 14,https://www.notabo.be/nl,2. Notarissen,Nog te sturen,,,
+Notaris,Notaris Kevin Verhaeghe,Steenokkerzeel,Van Frachenlaan 34,,02 751 95 22,https://www.notarissteenokkerzeel.be/nl,2. Notarissen,Eerst bellen,,,Op de site staat alleen een persoonlijk adres
+Notaris,Lens & Abbeloos,Vilvoorde,Grote Markt 21,,02 251 51 39,https://www.lexgo.be/nl/notarissen/15157-lens-abbeloos-notarissen,2. Notarissen,Niet bevestigd,,,Geen eigen website gevonden; nummer alleen uit een gids
+Notaris,"Peers, Vandenbosch & Van Elst",Vilvoorde,Van Helmontstraat 2,kantoor@peers-vandenbosch.be,02 251 00 97,https://www.notaire.be/etude/peers-vandenbosch-van-elst,2. Notarissen,Nog te sturen,,,"Kantoor heet nu Peers, Vandenbosch & Van Elst"
+Notaris,Notaris Katrien Devijver,Kampenhout,Frederik Wouterslaan 23,,016 65 50 21,https://www.notaire.be/etude/notaris-katrien-devijver,2. Notarissen,Eerst bellen,,,Alleen persoonlijk adres in de notarisgids
+Notaris,Moyson en Prodan,Kapelle-op-den-Bos,Acacialaan 37,info@not-moyson-prodan.be,015 71 23 78,https://www.notarissen-moyson-prodan.be/nl,2. Notarissen,Nog te sturen,,,
+Notaris,Boes & Praet,Grimbergen,Beiaardlaan 40,info@grimnot.be,02 269 13 92,https://www.grimnot.be/nl,2. Notarissen,Nog te sturen,,,
+Notaris,Bieseman & Van Riet,Grimbergen (Humbeek),Ter Eikenlaan 2,info@notariaathumbeek.be,02 269 15 04,https://www.notaire.be/etude/bieseman-van-riet-geassocieerde-notarissen,2. Notarissen,Nog te sturen,,,Bevestigd via de notarisgids notaire.be
+Notaris,Verhaegen Eekhaut Verlinden,Puurs-Sint-Amands,Molenstraat 6B,info@notarissenvev.be,03 889 01 10,https://www.notarissenvev.be/nl,2. Notarissen,Nog te sturen,,,
+Notaris,"Hellemans, Cuypers & Lepoutre",Hemiksem,Molendreef 20,notaris@notahem.be,03 887 45 09,https://www.notahem.be/nl,2. Notarissen,Nog te sturen,,,
+Notaris,Notarissen Aartselaar,Aartselaar,Antwerpsesteenweg 36,info@notarissenaartselaar.be,03 870 85 55,https://www.notarissenaartselaar.be/nl,2. Notarissen,Nog te sturen,,,
+Notaris,Notaris Jan Kindermans,Edegem,Prins Boudewijnlaan 243,notaris@notariskindermans.be,03 443 94 90,https://notariskindermans.be/,2. Notarissen,Nog te sturen,,,
+Notaris,Notaris Patrick Knevels,Mortsel,Liersesteenweg 135,info@notarisknevels.be,03 448 12 20,https://www.notarisknevels.be/nl,2. Notarissen,Nog te sturen,,,
+Notaris,Notaris Ilse Janssens,Kontich,Antwerpsesteenweg 83,,03 457 33 65,https://www.notaire.be/etude/notaris-ilse-janssens,2. Notarissen,Eerst bellen,,,Alleen persoonlijk adres in de notarisgids
+Makelaar,Heylen Vastgoed Lier,Lier,Antwerpsesteenweg 359,info@heylenvastgoed.be,03 361 00 03,https://www.heylenvastgoed.be/kantoor/lier,1. Makelaars,Nog te sturen,,,Centraal adres van Heylen; noem kantoor Lier in de mail
+Makelaar,Immobiliën Ignace Leysen,Lier,Kartuizersvest 9,,03 480 04 40,https://www.openingsuren.vlaanderen/immobilien/2500-lier,1. Makelaars,Niet bevestigd,,,Geen eigen website gevonden; nummer alleen uit een gids
+Makelaar,Lanens & Partners,Lier,Vismarkt 5,,03 488 64 64,https://www.openingsuren.vlaanderen/immobilien/2500-lier,1. Makelaars,Niet bevestigd,,,Geen eigen website gevonden; nummer alleen uit een gids
+Makelaar,Vastgoedplus,Duffel / Lier,,info@vastgoedplus.be,015 200 999,https://www.vastgoedplus.be/nl/,1. Makelaars,Nog te sturen,,,
+Makelaar,Pandenjagers,Duffel (regio),,info@pandenjagers.be,015 67 70 00,https://www.pandenjagers.be/,1. Makelaars,Nog te sturen,,,
+Makelaar,HFS-immo,Mechelen,Leopoldstraat 70/8,info@hfs-immo.be,0497 57 36 87,https://www.hfs-immo.be/,1. Makelaars,Nog te sturen,,,
+Makelaar,Immova,Sint-Katelijne-Waver,Lemanstraat 5,,015 31 31 50,https://www.openingsuren.vlaanderen/immobilien/2860-sint-katelijne-waver,1. Makelaars,Niet bevestigd,,,Geen eigen website gevonden; nummer alleen uit een gids
+Makelaar,C&M Vastgoed,Heist-op-den-Berg,Bergstraat 184,info@cm-vastgoed.be,0479 01 01 01,https://www.cm-vastgoed.be/,1. Makelaars,Nog te sturen,,,
+Makelaar,Boonstra Vastgoed,Heist-op-den-Berg / Willebroek,,info@boonstravastgoed.be,0468 05 05 05,https://www.boonstravastgoed.be/nl/home,1. Makelaars,Nog te sturen,,,
+Makelaar,Hillewaere Vastgoed Heist-op-den-Berg,Heist-op-den-Berg,Bergstraat 109,info@hillewaere.be,,https://www.hillewaere.be/nl/kantoren/heist-op-den-berg,1. Makelaars,Nog te sturen,,,Centraal adres van Hillewaere; noem kantoor Heist in de mail. Telefoon kantoor niet bevestigd
+Makelaar,Heylen Vastgoed Heist-op-den-Berg,Heist-op-den-Berg,Theofiel De Biestraat 11,info@heylenvastgoed.be,015 79 33 30,https://www.heylenvastgoed.be/kantoor/heist-op-den-berg,1. Makelaars,Nog te sturen,,,Centraal adres van Heylen; noem kantoor Heist in de mail
+Makelaar,Heylen Vastgoed Mortsel,Mortsel,Antwerpsestraat 34,info@heylenvastgoed.be,03 304 72 30,https://www.heylenvastgoed.be/kantoor/mortsel,1. Makelaars,Nog te sturen,,,Centraal adres van Heylen; noem kantoor Mortsel in de mail
+Makelaar,Dewaele Boom,Boom,Grote Markt 16,boom@dewaele.com,03 888 38 88,https://www.dewaele.com/nl/kantoren/boom,1. Makelaars,Nog te sturen,,,
+Makelaar,Dewaele Vilvoorde,Vilvoorde,Jean Baptiste Nowélei 37 A,vilvoorde@dewaele.com,02 253 13 83,https://www.dewaele.com/nl/kantoren/vilvoorde,1. Makelaars,Nog te sturen,,,
+Makelaar,Immo Vertommen,Keerbergen,Achiel Cleynhenslaan 19,,0496 26 47 26,https://www.immovertommen.be/,1. Makelaars,Eerst bellen,,,Op de site staan alleen persoonlijke adressen; ook 0496 53 90 53
