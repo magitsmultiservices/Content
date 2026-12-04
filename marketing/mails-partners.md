@@ -25,11 +25,11 @@ Ik ben Yelte Magits, oprichter van Magits Multiservices. Ik zag dat u [pand/aanb
 Daar kan ik u mee helpen. Ik maak kelders, zolders, garages of volledige woningen leeg, voer alles af en laat de ruimte proper achter. Omdat ik ook tuinonderhoud doe, kan de woning in één keer binnen én buiten klaar voor de verkoop of verhuur.
 
 Mijn prijzen zijn vast per volume, inclusief werkuren, vervoer en stortkosten:
-- tot 4 m³: € 199 (enkele meubels)
-- tot 6 m³: € 279 (kelder of garage)
-- tot 10 m³: € 439 (meerdere kamers)
-- tot 15 m³: € 599 (volledig appartement)
-- tot 20 m³: € 759 (volledig huis)
+- tot 4 m³: € 249 (enkele meubels)
+- tot 6 m³: € 349 (kelder of garage)
+- tot 10 m³: € 549 (meerdere kamers)
+- tot 15 m³: € 749 (volledig appartement)
+- tot 20 m³: € 949 (volledig huis)
 
 Alle prijzen zijn incl. btw. Voor bedrijven factureer ik excl. btw, via Peppol. Een prijs krijgt u snel: stuur me een paar foto's via WhatsApp en u krijgt een vaste prijs, zonder dat ik eerst moet langskomen.
 
@@ -58,7 +58,7 @@ Wat ik doe:
 - persoonlijke documenten, foto's of waardevolle zaken die we vinden, leg ik apart en geef ik aan de familie;
 - de woning proper opleveren, en desgewenst ook de tuin opruimen.
 
-Mijn prijzen zijn vast per volume, inclusief werkuren, vervoer en stortkosten: van € 199 (tot 4 m³) tot € 759 (tot 20 m³, een volledig huis), incl. btw. Een volledig appartement (tot 15 m³) kost € 599. Toeslag voor demontage van kasten of tuinhuizen: € 119. Op basis van foto's krijgen de erfgenamen vooraf een vaste prijs.
+Mijn prijzen zijn vast per volume, inclusief werkuren, vervoer en stortkosten: van € 249 (tot 4 m³) tot € 949 (tot 20 m³, een volledig huis), incl. btw. Een volledig appartement (tot 15 m³) kost € 749. Demontage van kasten of tuinhuizen kost € 20 extra per uur. Op basis van foto's krijgen de erfgenamen vooraf een vaste prijs.
 
 In de bijlage vindt u een folder die u gerust aan families kan meegeven. Ik bel u volgende week even op om kennis te maken, als u dat goed vindt.
 
@@ -80,12 +80,12 @@ Beste [naam],
 Ik ben Yelte Magits van Magits Multiservices. In appartementsgebouwen blijven er vaak spullen achter: volle kelders, rommel in gemeenschappelijke bergingen, of een inboedel van een huurder die vertrokken is. Ik ruim dat op, voer alles af en laat de ruimte proper achter.
 
 Ik werk met vaste prijzen per volume, inclusief werkuren, vervoer en stortkosten:
-- tot 4 m³: € 164,46 excl. btw (€ 199 incl.)
-- tot 6 m³: € 230,58 excl. btw (€ 279 incl.)
-- tot 10 m³: € 362,81 excl. btw (€ 439 incl.)
-- tot 15 m³: € 495,04 excl. btw (€ 599 incl.)
+- tot 4 m³: € 205,79 excl. btw (€ 249 incl.)
+- tot 6 m³: € 288,43 excl. btw (€ 349 incl.)
+- tot 10 m³: € 453,72 excl. btw (€ 549 incl.)
+- tot 15 m³: € 619,01 excl. btw (€ 749 incl.)
 
-Ik factureer via Peppol. Bij een gebouw met een groene zone kan ik ook het tuinonderhoud overnemen: dat kost € 45 per uur incl. btw, of € 175 voor een halve dag.
+Ik factureer via Peppol. Bij een gebouw met een groene zone kan ik ook het tuinonderhoud overnemen: dat kost € 45 per uur incl. btw, of € 335 voor een volledige dag.
 
 Stuur me gerust foto's via WhatsApp (+32 492 88 44 24), dan krijgt u een vaste prijs. In de bijlage vindt u mijn folder.
 
@@ -108,7 +108,7 @@ Ik ben Yelte Magits van Magits Multiservices. Wanneer iemand naar een woonzorgce
 
 Wat er meegaat naar het woonzorgcentrum, blijft gewoon staan. Al de rest haal ik weg en voer ik af, en de woning laat ik proper achter. Spullen die nog bruikbaar zijn, krijgen waar mogelijk een tweede leven.
 
-De prijzen zijn vast en vooraf gekend, inclusief werkuren, vervoer, stortkosten en btw: bijvoorbeeld € 279 voor een kelder of garage (tot 6 m³) en € 599 voor een volledig appartement (tot 15 m³). De familie stuurt foto's via WhatsApp en krijgt een vaste prijs, zonder verrassingen achteraf.
+De prijzen zijn vast en vooraf gekend, inclusief werkuren, vervoer, stortkosten en btw: bijvoorbeeld € 349 voor een kelder of garage (tot 6 m³) en € 749 voor een volledig appartement (tot 15 m³). De familie stuurt foto's via WhatsApp en krijgt een vaste prijs, zonder verrassingen achteraf.
 
 Mag ik u de folder in de bijlage bezorgen, zodat u het aan families kan meegeven wanneer zij daarom vragen?
 
@@ -129,7 +129,7 @@ Beste [naam],
 
 Ik ben Yelte Magits van Magits Multiservices. Ik kan me voorstellen dat uw klanten u regelmatig vragen: "Kunnen jullie die oude spullen ook meenemen?" Dat is net wat ik doe.
 
-Bij een verhuis of eindschoonmaak haal ik alles weg wat niet mee moet: meubels, toestellen, afval uit kelder of zolder. Ik voer het af, en daarna kan u ongestoord verhuizen of schoonmaken. Mijn prijzen zijn vast per volume, inclusief werkuren, vervoer en stortkosten, van € 199 (tot 4 m³) tot € 759 (tot 20 m³), incl. btw.
+Bij een verhuis of eindschoonmaak haal ik alles weg wat niet mee moet: meubels, toestellen, afval uit kelder of zolder. Ik voer het af, en daarna kan u ongestoord verhuizen of schoonmaken. Mijn prijzen zijn vast per volume, inclusief werkuren, vervoer en stortkosten, van € 249 (tot 4 m³) tot € 949 (tot 20 m³), incl. btw.
 
 Zo kan u uw klant een volledige oplossing bieden, zonder dat u zelf containers of stortkosten moet regelen. [Optioneel: voor elke klus die u doorstuurt, geef ik u graag een bedankje van € [bedrag].]
 
@@ -152,7 +152,7 @@ Beste [naam],
 
 Ik ben Yelte Magits van Magits Multiservices. Voor een renovatie moet een woning vaak eerst leeg: oude inboedel, de inhoud van kelder of zolder, of rommel in de tuin. Dat neem ik van u over, zodat uw ploeg meteen kan beginnen.
 
-Ik werk met vaste prijzen per volume, inclusief werkuren, vervoer en stortkosten: van € 164,46 excl. btw (tot 4 m³) tot € 627,27 excl. btw (tot 20 m³). Demontage van kasten of tuinhuizen kan ook, voor een toeslag van € 98,35 excl. btw. Ik factureer via Peppol.
+Ik werk met vaste prijzen per volume, inclusief werkuren, vervoer en stortkosten: van € 205,79 excl. btw (tot 4 m³) tot € 784,30 excl. btw (tot 20 m³). Demontage van kasten of tuinhuizen kan ook, voor € 16,53 extra per uur excl. btw. Ik factureer via Peppol.
 
 Gevaarlijk afval zoals asbest, vloeistoffen of gas neem ik niet mee.
 
